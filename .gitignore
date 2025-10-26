@@ -1,0 +1,6 @@
+shared/**
+!shared/dfs/
+!shared/dfs/MaxTemperature.java
+!shared/dfs/temperature.csv
+
+test.sh
